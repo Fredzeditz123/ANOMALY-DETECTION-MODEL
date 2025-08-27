@@ -1,0 +1,16 @@
+# Core scientific libraries
+numpy>=1.23.0
+pandas>=1.5.0
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.6.0
+
+# Model persistence
+joblib>=1.2.0
+
+# Web app framework (for the Streamlit code)
+streamlit>=1.22.0
+
+# Optional: for CSV download via base64 (part of Python standard library, so not required)
+# base64  <-- already included in Python
